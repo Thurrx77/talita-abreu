@@ -1,0 +1,17 @@
+SITE TALITA ABREU — COMO PERSONALIZAR
+
+1. Abra a pasta no VS Code.
+2. Adicione a foto profissional da Talita na pasta principal e nomeie como:
+   foto-talita.jpg
+3. O WhatsApp da Talita já está configurado no script.js. Para trocar no futuro, use o formato 55 + DDD + número, somente números.
+4. Se a área de atendimento for diferente, edite "Aracaju e região" no index.html.
+5. Abra index.html no navegador para visualizar.
+
+Arquivos:
+- index.html: conteúdo e estrutura
+- style.css: aparência e adaptação para celular
+- script.js: configuração do WhatsApp
+
+O site usa fontes do Google Fonts; para carregá-las, é necessária conexão com a internet.
+
+Identidade visual atualizada para rosa seco, com fundo rosado claro e detalhes em rosa queimado.
